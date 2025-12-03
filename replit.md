@@ -1,20 +1,22 @@
-# Prime Cleaners Tulsa Website
+# BetterMaids Website
 
 ## Overview
-Static website for Prime Cleaners Tulsa - a professional cleaning services company. Originally converted from a Miami-based Prime Cleaners website while maintaining the exact same design, structure, and functionality.
+Static website for BetterMaids - a professional cleaning services company in Tulsa, Oklahoma. Originally converted from a Miami-based Prime Cleaners website while maintaining the design, structure, and functionality.
 
 ## Project Structure
 ```
 www.theprimecleaner.com/
 ├── index.html           # Homepage
 ├── about-us.html        # About page
-├── book-now.html        # Booking page
+├── book-now.html        # Booking page (rebuilt with full form)
 ├── contact-us.html      # Contact page
 ├── career.html          # Careers page
 ├── sign-in.html         # User sign-in
 ├── assets/              # Local assets
-│   ├── the-prime-cleaners-tulsa.svg        # Updated Tulsa logo
-│   └── quality-guaranteed-badge-tulsa.svg  # Tulsa trust badge
+│   ├── bettermaids-logo.svg              # Header logo (blue text)
+│   ├── bettermaids-logo-inverse.svg      # Footer logo (white text)
+│   ├── the-prime-cleaners-tulsa.svg      # Legacy Tulsa logo
+│   └── quality-guaranteed-badge-tulsa.svg # Tulsa trust badge
 ├── Service Pages:
 │   ├── deep-cleaning.html
 │   ├── standard-cleaning.html
@@ -33,32 +35,48 @@ www.theprimecleaner.com/
 
 ## Recent Changes (December 2025)
 
-### Location Updates
+### Company Rebranding to BetterMaids
+- Updated company name from "Prime Cleaners" to "BetterMaids" across all pages
+- Created new BetterMaids logos with rubber duck mascot:
+  - Header logo: `assets/bettermaids-logo.svg` (blue text)
+  - Footer logo: `assets/bettermaids-logo-inverse.svg` (white text)
+- Updated all logo references in headers and footers
+
+### Footer Updates
+- Removed rubber ducky (gerald) icon from footer on all pages
+- Updated footer logo to use new BetterMaids branding
+- Updated copyright text to "BetterMaids"
+
+### Book Now Page Rebuild
+- Completely rebuilt book-now.html with native form functionality
+- Form includes:
+  - Zip Code and Email Address inputs
+  - Type of Cleaning dropdown
+  - Frequency options (One-Time, Weekly, Every 2 Weeks, Monthly)
+  - Property details (Bedrooms, Bathrooms, Square Feet)
+  - Add-Ons checkboxes (17 options including Inside Fridge, Inside Oven, etc.)
+  - Property Condition dropdown
+  - Pets dropdown
+- Interactive Booking Summary with real-time price calculation
+- Popular Questions FAQ section
+- Matches original design exactly
+
+### Location Updates (Previous)
 - All Miami references updated to Tulsa
 - All Florida references updated to Oklahoma
-- Phone number changed from (305) area code to (918) 555-2776
+- Phone number: (918) 555-2776
 - Google Maps links updated to Tulsa coordinates
-
-### Logo Updates
-- Created new Tulsa-branded logo: `assets/the-prime-cleaners-tulsa.svg`
-- Maintains rubber duck mascot with "TULSA" badge
-- Created Tulsa trust badge: `assets/quality-guaranteed-badge-tulsa.svg`
-- Displays "Trusted by Tulsa Locals"
 
 ### Social Media Video Sections
 - Removed social media reels/video sections from all service pages
-- Affected pages: career.html, carpet-cleaning.html, deep-cleaning.html, event-cleaning.html, move-in-out-cleaning.html, post-construction-cleaning.html, post-fumigation-cleaning.html, standard-cleaning.html, tile-grout-cleaning.html
 
 ### Testimonials
 - Updated reviewer names with Tulsa-based names:
-  - Diane Fargale → Sarah Mitchell
-  - Ryan Wilner → James Thompson
-  - Irene B → Michelle R.
+  - Sarah Mitchell, James Thompson, Michelle R.
 
 ## Technical Details
 - Original site exported from Webflow
 - CSS served from Webflow CDN
-- Some images still reference Webflow CDN
 - Local assets stored in `/assets/` directory
 - Python HTTP server for development (port 5000)
 
@@ -70,5 +88,6 @@ cd www.theprimecleaner.com && python -m http.server 5000
 ## User Preferences
 - Keep exact same design/structure as original
 - Remove social media video sections
-- Use realistic Tulsa-based testimonial names
-- Maintain rubber duck mascot branding style
+- Remove rubber ducky from footer
+- Use BetterMaids branding with rubber duck mascot logo
+- Maintain Tulsa location references
