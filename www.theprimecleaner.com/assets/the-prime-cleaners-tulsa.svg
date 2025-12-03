@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48">
+  <defs>
+    <style>
+      .logo-text { font-family: 'Dosis', sans-serif; font-weight: 700; fill: #1d3558; }
+      .logo-duck { fill: #ffcc00; }
+      .logo-duck-eye { fill: #1d3558; }
+    </style>
+  </defs>
+  <!-- Rubber Duck Icon -->
+  <g transform="translate(5, 8)">
+    <path class="logo-duck" d="M25.5,8C25.3,3.8,21.7,0.5,17.4,0.5c-4.1,0-7.5,3.1-7.9,7.1C4.2,6.2,0.5,8.5,0.5,12.3c0,3.9,3.8,7,8.5,7h16c4.7,0,8.5-3.1,8.5-7c0-2.8-2.2-5.2-5.3-6.2C27.3,4.5,26.3,3.8,25.5,3c0.5,1.7,0.3,3.4,0,5z"/>
+    <circle class="logo-duck-eye" cx="20" cy="8" r="2"/>
+    <path class="logo-duck" d="M28,5.5c2.5,0.5,4.5,0.5,5-0.5s-1-1.5-3-1.5"/>
+  </g>
+  <!-- Prime Cleaners Text -->
+  <text class="logo-text" x="42" y="24" font-size="18">Prime</text>
+  <text class="logo-text" x="42" y="43" font-size="14">Cleaners</text>
+  <!-- Tulsa Badge -->
+  <rect x="110" y="28" width="45" height="16" rx="3" fill="#1d3558"/>
+  <text x="132.5" y="40" text-anchor="middle" font-family="Dosis, sans-serif" font-size="10" font-weight="600" fill="#ffffff">TULSA</text>
+</svg>
